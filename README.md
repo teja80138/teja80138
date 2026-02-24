@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Teja Sai Reddy</h1>
-<h3 align="center">AI Engineer | Full-Stack Developer | Cybersecurity Enthusiast | Open-Source Contributor</h3>
+<h3 align="center">Intrested in AI Engineer | Full-Stack Developer | Cybersecurity Enthusiast | Open-Source Contributor</h3>
 
 ---
 
