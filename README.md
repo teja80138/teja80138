@@ -30,7 +30,7 @@ I focus on transforming theoretical AI concepts into real-world deployable appli
 
 ---
 
-## 📌 Key Projects (Pinned Repositories)
+## 📌 Key Projects 
 
 🔹 **Exam Seating Management System**  
 Java-based GUI application that automates exam hall seat allocation using CSV input with randomized student distribution and room-wise capacity management.
