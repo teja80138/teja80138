@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Teja Sai Reddy</h1>
-<h3 align="center">Intrested in AI Engineer | Full-Stack Developer | Cybersecurity Enthusiast | Open-Source Contributor</h3>
+<h3 align="center">Intrested in AI Engineer | Full-Stack Developer | Data Engineer | Open-Source Contributor</h3>
 
 ---
 
@@ -8,7 +8,7 @@
 🎓 B.Tech student specializing in Artificial Intelligence  
 🤖 Passionate about building scalable AI-powered applications  
 🔍 Interested in Machine Learning, RAG Systems & Cybersecurity  
-🐧 Linux & Open-Source Enthusiast (Fedora Contributor)  
+🐧 Linux & Open-Source Enthusiast  
 📊 Open Data Contributor for Computer Vision Models  
 
 I focus on transforming theoretical AI concepts into real-world deployable applications that solve practical problems.
@@ -25,7 +25,8 @@ I focus on transforming theoretical AI concepts into real-world deployable appli
 - Java Application Development  
 - Cybersecurity Fundamentals  
 - Linux (Fedora, Zorin OS)  
-- Networking & Nmap Scanning  
+- Networking & Nmap Scanning
+- DevOps
 
 ---
 
@@ -65,14 +66,15 @@ Annotated image dataset contribution for training AI-based computer vision model
 - Conducted 50+ OpenStreetMap Sessions  
 - Open Data Contributor for Computer Vision  
 - Organized Developer Hackathons  
-- Teaching Design Thinking to B.Tech Students  
+- Teaching Design Thinking to B.Tech Students
+- Organised Technical Fests
 
 ---
 
 ## 📫 Connect With Me
 
 - GitHub: https://github.com/teja80138  
-- LinkedIn: Add Your LinkedIn Here  
+- Code.swecha://https://code.swecha.org/Teja80138 
 
 ---
 
